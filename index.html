@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Doodle Pad — Kaleidoscope Sketch</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div id="ui">
+    <div class="panel">
+      <label>
+        Symmetry
+        <input type="range" id="symmetry" min="1" max="16" value="6" />
+        <span id="symmetryVal">6</span>
+      </label>
+      <label>
+        Brush size
+        <input type="range" id="brushSize" min="1" max="30" value="6" />
+        <span id="brushSizeVal">6</span>
+      </label>
+      <label>
+        Trail fade
+        <input type="range" id="fade" min="1" max="30" value="8" />
+        <span id="fadeVal">8</span>
+      </label>
+      <label class="checkbox">
+        <input type="checkbox" id="rainbow" checked />
+        Rainbow mode
+      </label>
+      <div class="buttons">
+        <button id="clearBtn">Clear</button>
+        <button id="saveBtn">Save PNG</button>
+      </div>
+    </div>
+    <button id="toggleUi" title="Hide controls">✕</button>
+  </div>
+  <button id="showUi" title="Show controls">☰</button>
+
+  <div id="hint">Draw anywhere. Press <kbd>H</kbd> to hide the panel.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
